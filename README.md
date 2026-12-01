@@ -22,7 +22,7 @@
 
 ## Core Revenue Streams
 1. Direct AffCoin + order commissions from new users
-2. Secondary 20% of everything your recruited affiliates earn (forever)
+2. Potential team commissions only if the current official program terms confirm eligibility, rate and duration
 3. High-volume TikTok discovery traffic + YouTube search compounding
 
-Built for aggressive execution. No fluff.
+No income is guaranteed. Verify program availability, account eligibility, commission rules, tracking links and payout terms in the official Temu account before promoting.
