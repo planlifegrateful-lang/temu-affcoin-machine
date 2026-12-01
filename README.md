@@ -1,7 +1,7 @@
 # TEMU AFFCOIN MACHINE — 10/10 Command Center
 
 **Owner:** planlifegrateful-lang  
-**Status:** Fully operational system ready for AffCoin links
+**Status — December 1, 2026:** Repository assets and workflow notes exist. Temu program eligibility, account access, active commission terms, tracked links, and any connected automation have not been verified. Treat this as a prepared workflow, not a confirmed active revenue stream.
 
 ## Quick Start (Do This Now)
 1. Open Temu app → Share & Earn AffCoin page
